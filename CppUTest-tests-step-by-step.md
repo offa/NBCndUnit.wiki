@@ -1,5 +1,7 @@
 # CppUTest tests step-by-step
 
+A step-by-step guide to setup and run CppUTest tests with NetBeans.
+
 
 ## 1. Setup CppUTest
 
