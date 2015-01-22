@@ -48,7 +48,7 @@ Beside regular test source files, CppUTest requires a single test main. For the 
 - **AllTests.cpp** - *test main*
 - **ExampleSuite.cpp** - *test suite*
 
-![Project structure](http://fs1.directupload.net/images/150122/a7wbqmo9.png)
+![Project structure](http://fs1.directupload.net/images/150122/6tv4ct2k.png)
 
 
 ## 4.1 Test main
@@ -142,7 +142,7 @@ The are started by either clicking *Test* on the project,  the test folder or pr
 
 If everything is ok, the tests are compiled and executed. Finally the test result window is shown (if not, a balloon-tip will appear; the result window can be set to show up per default after tests are exuted).
 
-![Test results - one failed](http://fs1.directupload.net/images/150122/pkjbi2tr.png)
+![Test results - one failed](http://fs2.directupload.net/images/150122/dgoi5b2l.png)
 
 As expected the testcase *testWillFail* failed.
 
@@ -168,7 +168,7 @@ TEST(ExampleSuite, testWillFail)
 ```
 Running the test suite again will confirm that everything is ok now.
 
-![Test results - all ok](http://fs1.directupload.net/images/150122/mbe5k7uk.png)
+![Test results - all ok](http://fs1.directupload.net/images/150122/suu9b7py.png)
 
 
 # 6. Add another test suite
@@ -198,4 +198,4 @@ TEST(AnotherSuite, testTwo)
 
 The new test suite is added automatically. Running the tests again will show the second suite. Every test passed!
 
-![Test results - second test suite](http://fs1.directupload.net/images/150122/5l8oxfjb.png)
+![Test results - second test suite](http://fs2.directupload.net/images/150122/775vg9lq.png)
