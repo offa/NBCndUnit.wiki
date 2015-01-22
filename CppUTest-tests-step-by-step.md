@@ -1,14 +1,12 @@
-# CppUTest tests step-by-step
-
 A step-by-step guide to setup and run CppUTest tests with NetBeans.
 
 
-## 1. Setup CppUTest
+# 1. Setup CppUTest
 
 Setup CppUTest as described [here](https://cpputest.github.io/).
 
 
-## 2. Create a C/C++ NetBeans Project
+# 2. Create a C/C++ NetBeans Project
 
 Create a new C/C++ Project:
 
@@ -17,7 +15,7 @@ Create a new C/C++ Project:
 *Optional: Create a test folder / logical folder within `Test Files`. In this example, a test folder `cpputest` is used.*
 
 
-## 3. Add CppUTest to NetBeans
+# 3. Add CppUTest to NetBeans
 
 As other libraries, CppUTest has to be added to the NetBeans project. This includes:
 
@@ -29,21 +27,21 @@ If the CppUTest extensions are used, `libCppUTestExt` from *<cpputest binary dir
 The settings can be added to the whole project, or just to the `Test Files`. As a recommendation add those settings to `Test Files` only.
 
 
-### 3.1 Include path
+## 3.1 Include path
 
 Add the include path to ...
 
 **`Project / Test files properties -> C++ Compiler -> Include directories`**
 
 
-### 3.2 Library
+## 3.2 Library
 
 Add the libraries to ...
 
 **`Project / Test files properties -> Linker -> Libraries`** and **`Additional Library Directories`**.
 
 
-## 4. Write Tests files
+# 4. Write Tests files
 
 Beside regular test source files, CppUTest requires a single test main. For the first, two C++ files are created:
 
@@ -53,7 +51,7 @@ Beside regular test source files, CppUTest requires a single test main. For the 
 ![Project structure](http://fs1.directupload.net/images/150122/a7wbqmo9.png)
 
 
-### 4.1 Test main
+## 4.1 Test main
 
 Create a new C++ source file *AllTests.cpp* within the test directory.  This file provides the *main* for the tests. 
 
@@ -138,7 +136,7 @@ TEST(ExampleSuite, testWillFail)
 
 While the first tests should pass, the last one is intended to fail.
 
-## 5. Run tests
+# 5. Run tests
 
 The are started by either clicking *Test* on the project,  the test folder or pressing the shortcut.
 
@@ -173,7 +171,7 @@ Running the test suite again will confirm that everything is ok now.
 ![Test results - all ok](http://fs1.directupload.net/images/150122/mbe5k7uk.png)
 
 
-## 6. Add another test suite
+# 6. Add another test suite
 
 Add another C++ source file *AnotherSuite.pp*.
 
