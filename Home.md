@@ -3,6 +3,7 @@
 ## Guides
 
 - [[CppUTest tests step-by-step|CppUTest-tests-step-by-step]]
+- [[Enabling verbose mode|enabling-verbose-mode]]
 
 ## Documentation
 
