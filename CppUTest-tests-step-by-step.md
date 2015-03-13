@@ -21,10 +21,10 @@ In this example, a test folder `cpputest` is used.
 
 As other libraries, CppUTest has to be added to the NetBeans project. This includes:
 
-- Include path (*<cpputest dir>/include/*)
-- Library (`libCppUTest` from *<cpputest binary dir>/CppUTest/*)
+- Include path (*`<cpputest dir>/include/`*)
+- Library (`libCppUTest` from *`<cpputest binary dir>/CppUTest/`*)
 
-If the CppUTest extensions are used, `libCppUTestExt` from *<cpputest binary dir>/CppUTestExt/* is added too.
+If the CppUTest extensions are used, `libCppUTestExt` from *`<cpputest binary dir>/CppUTestExt/`* is added too.
 
 The settings can be added to the whole project, or just to the `Test Files`. As a recommendation add those settings to `Test Files` only.
 
