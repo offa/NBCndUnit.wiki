@@ -12,7 +12,9 @@ Create a new C/C++ Project:
 
 **`New Project -> C/C++ -> Select a project type`**
 
-*Optional: Create a test folder / logical folder within `Test Files`. In this example, a test folder `cpputest` is used.*
+*Optional: Create a test folder / logical folder within `Test Files`.*
+
+In this example, a test folder `cpputest` is used.
 
 
 # 3. Add CppUTest to NetBeans
