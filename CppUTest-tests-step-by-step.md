@@ -45,7 +45,7 @@ Add the libraries to ...
 **`Project / Test files properties -> Linker -> Libraries`** and **`Additional Library Directories`**.
 
 
-# 4. Write Tests files
+# 4. Create Tests files
 
 Beside regular test source files, CppUTest requires a single test main. For the first, two C++ files are created:
 
