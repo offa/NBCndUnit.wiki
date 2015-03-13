@@ -1,6 +1,6 @@
 A step-by-step guide to setup and run CppUTest tests with NetBeans.
 
-_For a shorter guide using the file wizard see: [[CppUTest tests the easy way|CppUTest-tests-the-easy-way]]_
+_For a faster guide using the file wizard see: [[CppUTest tests the easy way|CppUTest-tests-the-easy-way]]_
 
 
 # 1. Setup CppUTest
