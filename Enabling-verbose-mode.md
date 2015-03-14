@@ -1,6 +1,6 @@
 Frameworks listed on this page do not run in *verbose mode* per default and must therefore enable it.
 
-**Note:** There are boilerplates (named `AllTests.cpp`) in the `examples` directory which have verbose mode already enabled.
+*Files created using the file wizard have this configured already.*
 
 
 # CppUTest
