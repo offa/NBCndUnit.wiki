@@ -11,6 +11,6 @@
 
 - [NetBeans](https://netbeans.org/)
 - [CppUTest](https://cpputest.github.io/)
-- [GoogleTest](https://code.google.com/p/googletest/) / [GoogleMock](https://code.google.com/p/googlemock/)
+- [GoogleTest (gtest) and GoogleMock (gmock)](https://github.com/google/googletest)
 - [libunittest C++](http://libunittest.sourceforge.net/)
 
