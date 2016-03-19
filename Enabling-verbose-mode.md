@@ -18,7 +18,7 @@ int main(int argc, char** argv)
     args.push_back("-v"); // Enable verbose output
     args.push_back("-c"); // Enable colored output (optional)
     
-    return CommandLineTestRunner::RunAllTests(args.size(), &args[0]);
+    return RUN_ALL_TESTS(args.size(), &args[0]);
 }
 
 ```
