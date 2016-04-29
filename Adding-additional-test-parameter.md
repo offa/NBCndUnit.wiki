@@ -3,7 +3,7 @@ A guide to add additional test parameters to the test execution (using CppUTest)
 
 # 1. Requirements
 
-A ready-to-use C/C++ project with CppUTest configured and a test main (eg. **AllTests.cpp**).
+A ready-to-use C/C++ project with CppUTest configured and a test main (eg. **TestMain.cpp**).
 
 
 # 2. Adding test parameters
@@ -12,7 +12,7 @@ The parameters (actually they are command line arguments) are put into a vector 
 
 In a proper test main, there are already arguments: One enables the verbose output (`-v`) and (optional) a second one adds some color (`-c`).
 
-**AllTests.cpp**
+**TestMain.cpp**
 
 ```.cpp
 #include <CppUTest/CommandLineTestRunner.h>
