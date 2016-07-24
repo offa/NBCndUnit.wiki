@@ -1,1 +1,19 @@
-TODO
+Enabling Test Support for NetBeans projects created from existing C / C++ projects (eg. Makefile, CMake, …).
+
+# 1. Project requirements
+
+The project requires two defined make targets: 
+
+ - `build-tests` – builds the tests, executed before running the tests (can be empty)
+ - `test` – **runs** the tests _(using verbose output)_
+
+# 2. Enable Test Support
+
+In addition, the Netbeans Project configuration must contain a Test Files Folder. The project can be upgraded using the New File Wizzard for Unit Test / Test Main files.
+
+1. Go to _**`New Files → Unit Tests → <select any>`**_
+1. **Enable** _"Configure custom Project"_
+
+A Test Files folder is added to the NetBeans project – not visible at file level.
+
+This step is needed only once per project, though doing this more than once has no effect.
