@@ -7,6 +7,8 @@ The project requires two defined make targets:
  - `build-tests` – builds the tests, executed before running the tests (can be empty)
  - `test` – **runs** the tests _(using verbose output)_
 
+_**Note:** `test` is a reserved target on Cmake – please see [A. Workaround for CMake](#a-workaround-for-cmake)._
+
 
 # 2. Enable Test Support
 
