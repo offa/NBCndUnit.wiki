@@ -26,4 +26,4 @@ This step is needed only once per project, though doing this more than once has 
 To workaround the reserved `test`-Target:
 
 1. _**Don't**_ call **`enable_testing()`**
-1. Set Policy for `CMP0037` to `OLD`: **`cmake_policy(SET CMP0037 OLD)`** (see [CMake #12960](https://cmake.org/Bug/view.php?id=12960))
+1. Set Policy for [CMP0037](https://cmake.org/cmake/help/v3.0/policy/CMP0037.html) to `OLD`: **`cmake_policy(SET CMP0037 OLD)`** (related: [CMake #12960](https://cmake.org/Bug/view.php?id=12960))
