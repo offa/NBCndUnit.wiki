@@ -17,6 +17,15 @@ In addition, the Netbeans Project configuration must contain a Test Files Folder
 1. Go to _**`New Files → Unit Tests → <select any>`**_
 1. **Enable** _"Configure custom Project"_
 
+#### New Unit Test:
+
+![Unit Test](http://fs5.directupload.net/images/160724/4hjgp84x.png)
+
+#### New Test Main:
+
+![Test Main](http://fs5.directupload.net/images/160724/zzc44etu.png)
+
+
 A Test Files folder is added to the NetBeans project – not visible at file level.
 
 This step is needed only once per project, though doing this more than once has no effect.
