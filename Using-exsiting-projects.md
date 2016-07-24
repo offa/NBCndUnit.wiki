@@ -7,6 +7,7 @@ The project requires two defined make targets:
  - `build-tests` – builds the tests, executed before running the tests (can be empty)
  - `test` – **runs** the tests _(using verbose output)_
 
+
 # 2. Enable Test Support
 
 In addition, the Netbeans Project configuration must contain a Test Files Folder. The project can be upgraded using the New File Wizzard for Unit Test / Test Main files.
@@ -17,3 +18,12 @@ In addition, the Netbeans Project configuration must contain a Test Files Folder
 A Test Files folder is added to the NetBeans project – not visible at file level.
 
 This step is needed only once per project, though doing this more than once has no effect.
+
+***
+
+# A. Workaround for CMake
+
+To workaround the reserved `test`-Target:
+
+1. _**Don't**_ call **`enable_testing()`**
+1. Set Policy for `CMP0037` to `OLD`: **`cmake_policy(SET CMP0037 OLD)`** (see [CMake #12960](https://cmake.org/Bug/view.php?id=12960))
