@@ -1,4 +1,4 @@
-**NBM Releases** (_Plugin Manager_ / _NetBeans Plugin Portal_) are **_signed_** using following **signature key**:
+**NBM Releases** are **_signed_** using following **signature key**:
 
 ## Owner:
 > CN=Offa, OU=Etrof, O=Netbeans, L=Github.com/offa, ST=Unknown, C=BV
